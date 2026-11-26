@@ -1,6 +1,6 @@
 
 import dotenv from "dotenv";
-dotenv.config();
+dotenv.config({quit:true});
 
 export const ENV={
     PORT:process.env.PORT,
